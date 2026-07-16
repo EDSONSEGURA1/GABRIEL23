@@ -13,8 +13,7 @@ class StudentModel {
     required this.isActive,
   });
 
-  // convierte un objeto StudentModel a un Map de JSON para enviar a Firebase
-  Map<String, dynamic> toFirestore() {
+    Map<String, dynamic> toFirestore() {
     return {
       'name': name,
       'enrollment': enrollment,
@@ -23,8 +22,7 @@ class StudentModel {
     };
   }
 
-  // Crea un studentModel a partir de un documento recibido de Firebase
-  factory StudentModel.fromFirestore(String id, Map<String, dynamic> data) {
+    factory StudentModel.fromFirestore(String id, Map<String, dynamic> data) {
     return StudentModel(
       id: id,
       name: data['name'],
